@@ -1,0 +1,88 @@
+/**
+ * Les couleurs pointent vers des variables CSS définies dans GlobalStyle :
+ * le mode sombre change les valeurs sans recharger le thème.
+ */
+export const tokens = {
+  colors: {
+    page: 'var(--color-page)',
+    sheet: 'var(--color-sheet)',
+    field: 'var(--color-field)',
+    ink: 'var(--color-ink)',
+    inkMuted: 'var(--color-ink-muted)',
+    hairline: 'var(--color-hairline)',
+    grid: 'var(--color-grid)',
+    axis: 'var(--color-axis)',
+    fieldBorder: 'var(--color-field-border)',
+    thumb: 'var(--color-thumb)',
+    accent: 'var(--color-accent)',
+    accentHover: 'var(--color-accent-hover)',
+    accentInk: 'var(--color-accent-ink)',
+    onAccent: 'var(--color-on-accent)',
+    accentWash: 'var(--color-accent-wash)',
+    noteWash: 'var(--color-note-wash)',
+    error: 'var(--color-error)',
+    seriesFloor: 'var(--color-series-floor)',
+    seriesCeiling: 'var(--color-series-ceiling)',
+    seriesSuggestion: 'var(--color-series-suggestion)',
+    splitPartner: 'var(--color-split-partner)',
+    onSplitPartner: 'var(--color-on-split-partner)',
+    splitOwner: 'var(--color-split-owner)',
+    onSplitOwner: 'var(--color-on-split-owner)',
+    splitCapital: 'var(--color-split-capital)',
+    onSplitCapital: 'var(--color-on-split-capital)',
+  },
+  fonts: {
+    display: "'Spectral', Georgia, 'Times New Roman', serif",
+    ui: "'Atkinson Hyperlegible Next Variable', 'Atkinson Hyperlegible Next', system-ui, sans-serif",
+  },
+  fontSizes: {
+    xs: '0.8125rem',
+    sm: '0.875rem',
+    md: '1rem',
+    lg: '1.125rem',
+    xl: '1.3125rem',
+    '2xl': '1.5rem',
+    '3xl': '2.25rem',
+    '4xl': '3rem',
+    '5xl': '3.75rem',
+  },
+  fontWeights: {
+    normal: 400,
+    medium: 500,
+    semibold: 600,
+    bold: 700,
+  },
+  lineHeights: {
+    tight: 1.1,
+    snug: 1.3,
+    body: 1.5,
+    prose: 1.65,
+  },
+  spacing: {
+    '2xs': '2px',
+    xs: '4px',
+    sm: '8px',
+    md: '16px',
+    lg: '24px',
+    xl: '32px',
+    '2xl': '48px',
+    '3xl': '64px',
+  },
+  radii: {
+    sm: '3px',
+    md: '6px',
+    pill: '999px',
+  },
+  measures: {
+    prose: '68ch',
+    hint: '44ch',
+  },
+  durations: {
+    quick: '120ms',
+    move: '220ms',
+  },
+  media: {
+    md: '@media (min-width: 720px)',
+    lg: '@media (min-width: 1040px)',
+  },
+} as const;
