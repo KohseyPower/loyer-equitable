@@ -77,3 +77,8 @@ Fontsource) : la page ne contacte aucun service tiers. Les chiffres sont gardés
   [SeLoger](https://edito.seloger.com/conseils-d-experts/reglementations/habiter-chez-conjoint-proprietaire-avantages-obligations)
 - Outil voisin : [WeZioo](https://www.wezioo.com/fr/outils/loyer-partenaire-proprietaire), qui donne la part des
   charges hors crédit et la part du loyer de marché, sans les intérêts d'emprunt.
+
+## Licence
+
+[MIT](./LICENSE) : libre de réutiliser, modifier et redistribuer ce code, y compris à des fins commerciales,
+en conservant la mention de copyright.
